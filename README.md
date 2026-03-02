@@ -67,9 +67,10 @@ Examples of detectable objects include:
 Real-Time-Object-Detection-YOLOv8/
 │
 ├── app.py
+├── smart_surveillance.py
 ├── requirements.txt
-├── README.md
-└── demo_video.mp4
+├── demo_video.mp4
+└── README.md
 ```
 ---
 
@@ -99,13 +100,22 @@ After running the command, the application will automatically open in your brows
 
 ---
 
+### Run Real-Time Webcam Detection
+
+```
+python smart_surveillance.py
+```
+
+This starts **real-time object detection using your webcam**.
+
+---
+
 ## How to Use
 
-1. Run the application
-2. Upload an **image or video**
-3. The model processes the input
-4. Detected objects are highlighted with **bounding boxes and labels**
-5. Results are displayed in the web interface
+1. Run either the Streamlit app or the webcam script.
+2. Upload an **image or video** (in the web app) or use the **webcam script**.
+3. The model processes the input.
+4. Detected objects are highlighted with **bounding boxes and labels**.
 
 ---
 
